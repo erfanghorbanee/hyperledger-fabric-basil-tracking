@@ -1,0 +1,10 @@
+org/hyperledger/fabric/samples/basil/BasilContract.java
+ org.hyperledger.fabric.samples.basil.BasilContract
+org/hyperledger/fabric/samples/basil/BasilLeg.java
+ org.hyperledger.fabric.samples.basil.BasilLeg
+org/hyperledger/fabric/samples/basil/HistoryRecord.java
+ org.hyperledger.fabric.samples.basil.HistoryRecord
+org/hyperledger/fabric/samples/basil/Basil.java
+ org.hyperledger.fabric.samples.basil.Basil
+org/hyperledger/fabric/samples/basil/Owner.java
+ org.hyperledger.fabric.samples.basil.Owner
